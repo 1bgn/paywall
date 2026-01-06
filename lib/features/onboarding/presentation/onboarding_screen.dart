@@ -1,5 +1,6 @@
 // features/onboarding/presentation/screens/onboarding_screen.dart
 import 'package:flutter/material.dart';
+import 'package:paywall/di/init_di.dart';
 import 'package:paywall/features/onboarding/presentation/widgets/onboarding_content.dart';
 import 'package:signals/signals_flutter.dart';
 
@@ -15,7 +16,7 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-  final _controller = OnboardingController();
+  final _controller = getIt<OnboardingController>();
   final _pageController = PageController();
 
   final List<OnboardingItem> _pages = [

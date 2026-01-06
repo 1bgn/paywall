@@ -1,5 +1,7 @@
 // features/home/presentation/screens/home_screen.dart
 import 'package:flutter/material.dart';
+import 'package:get_it/get_it.dart';
+import 'package:paywall/di/init_di.dart';
 import 'package:paywall/features/general_screen/presentation/widgets/content_card.dart';
 import 'package:signals/signals_flutter.dart';
 import 'controller/general_controller.dart';
@@ -12,7 +14,7 @@ class GeneralScreen extends StatefulWidget {
 }
 
 class _GeneralScreenState extends State<GeneralScreen> {
-  final _controller = GeneralController();
+  final _controller = getIt<GeneralController>();
 
   @override
   void initState() {

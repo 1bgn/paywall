@@ -1,9 +1,10 @@
 // features/home/controller/home_controller.dart
 import 'package:flutter/material.dart';
+import 'package:injectable/injectable.dart';
 import 'package:signals/signals.dart';
 
 import '../../../../core/storage/shared_prefs_service.dart';
-
+@Injectable()
 class GeneralController {
   final isLoading = signal<bool>(false);
   final items = signal<List<Map<String, dynamic>>>([]);

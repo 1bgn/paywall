@@ -1,6 +1,7 @@
+import 'package:injectable/injectable.dart';
 import 'package:signals/signals.dart';
 import '../../../core/storage/shared_prefs_service.dart';
-
+@Injectable()
 class OnboardingController {
   final currentPage = signal<int>(0);
   final isCompleted = signal<bool>(false);

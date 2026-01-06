@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:paywall/features/paywall/presentation/widgets/feature_list.dart';
 import 'package:paywall/features/paywall/presentation/widgets/subscription_card.dart';
 import 'package:signals/signals_flutter.dart';
+import '../../../di/init_di.dart';
 import '../controller/paywall_screen_controller.dart';
 import '../domain/models/subscription_plan.dart';
 
@@ -14,7 +15,7 @@ class PaywallScreen extends StatefulWidget {
 }
 
 class _PaywallScreenState extends State<PaywallScreen> {
-  final _controller = PaywallController();
+  final _controller = getIt<PaywallController>();
 
   final List<SubscriptionPlan> _plans = [
     SubscriptionPlan(
